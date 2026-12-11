@@ -1,0 +1,17 @@
+{
+  "name": "PRISM · 日版宝可梦卡包收藏",
+  "short_name": "PRISM 卡包",
+  "description": "日版宝可梦集换式卡牌拆包模拟：210+ 套补充包、真实卡图、按实包概率抽卡、典藏册收集。",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0d12",
+  "theme_color": "#0a0d12",
+  "lang": "zh-CN",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
